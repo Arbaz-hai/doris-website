@@ -211,6 +211,7 @@ export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS} -javaagent:/your/path/to/opentele
 export OTEL_JAVAAGENT_LOGGING="none" # Disable Otel logs to prevent interference with application logs
 export OTEL_SERVICE_NAME="myproject"
 export OTEL_TRACES_EXPORTER="otlp" # Send trace data using OTLP protocol
+export OTEL_EXPORTER_OTLP_PROTOCOL="grpc"
 export OTEL_EXPORTER_OTLP_ENDPOINT="http://localhost:4317" # Address of the OpenTelemetry Collector
 
 java -jar myproject-0.0.1-SNAPSHOT.jar
